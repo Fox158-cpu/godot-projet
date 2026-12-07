@@ -1,17 +1,27 @@
 ; Engine configuration file.
-; Projet Godot 4.7 — extensions : Terrain3D, Effekseer, Voxel Tools.
-; Jolt Physics et Recast (navigation) sont intégrés à Godot 4.4+.
+; Final Randonnée 10 — portage Godot 4.7.
+; Jolt Physics, FastNoiseLite et Recast (navigation) sont intégrés à Godot : rien à installer.
 
 config_version=5
 
 [application]
 
-config/name="godot-projet"
+config/name="Final Randonnée 10 - Jean Luc Edition"
+config/description="Portage 3D de Final Randonnée 10 dans Godot 4."
+run/main_scene="res://scenes/tableau_1.tscn"
 config/features=PackedStringArray("4.7", "Forward Plus")
 
-[editor_plugins]
+[autoload]
 
-enabled=PackedStringArray("res://addons/effekseer/plugin.cfg", "res://addons/terrain_3d/plugin.cfg")
+Donnees="*res://scripts/donnees.gd"
+Partie="*res://scripts/partie.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
 
 [navigation]
 
@@ -25,3 +35,4 @@ enabled=PackedStringArray("res://addons/effekseer/plugin.cfg", "res://addons/ter
 [rendering]
 
 renderer/rendering_method="forward_plus"
+anti_aliasing/quality/msaa_3d=2
