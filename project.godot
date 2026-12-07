@@ -1,0 +1,27 @@
+; Engine configuration file.
+; Projet Godot 4.7 — extensions : Terrain3D, Effekseer, Voxel Tools.
+; Jolt Physics et Recast (navigation) sont intégrés à Godot 4.4+.
+
+config_version=5
+
+[application]
+
+config/name="godot-projet"
+config/features=PackedStringArray("4.7", "Forward Plus")
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/effekseer/plugin.cfg", "res://addons/terrain_3d/plugin.cfg")
+
+[navigation]
+
+3d/default_cell_size=0.25
+3d/default_cell_height=0.25
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+renderer/rendering_method="forward_plus"

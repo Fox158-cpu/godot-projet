@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.dll binary
+*.so binary
+*.dylib binary
+*.a binary
+*.wasm binary
+*.framework/** binary
